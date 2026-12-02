@@ -96,8 +96,8 @@
 ## Github Stats
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats-tan-rho-95.vercel.app/api/top-langs/?username=LabreCoder&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800&v=3"/>
-  <img height="180em" src="https://github-readme-stats-tan-rho-95.vercel.app/api?username=LabreCoder&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&cache_seconds=1800&v=3"/>
+  <img height="220em" src="https://github-readme-stats-tan-rho-95.vercel.app/api/top-langs/?username=LabreCoder&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&cache_seconds=1800&v=3"/>
+  <img height="220em" src="https://github-readme-stats-tan-rho-95.vercel.app/api?username=LabreCoder&theme=tokyonight&hide_border=true&show_icons=true&include_all_commits=true&cache_seconds=1800&v=3"/>
 </div>
 
 ---
